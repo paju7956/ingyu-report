@@ -1,0 +1,35 @@
+@startuml
+title Strategy Pattern Example (무기 전략)
+
+interface IWeapon {
+    +Offensive()
+}
+
+class Sword {
+    +Offensive()
+}
+class Shield {
+    +Offensive()
+}
+class Crossbow {
+    +Offensive()
+}
+
+class TakeWeaponStrategy {
+    -IWeapon _weapon
+    +SetWeapon(IWeapon weapon)
+    +Attack()
+}
+
+class ProgramStrategy {
+    +Main(string[] args)
+}
+
+IWeapon <|.. Sword
+IWeapon <|.. Shield
+IWeapon <|.. Crossbow
+
+TakeWeaponStrategy --> IWeapon
+ProgramStrategy --> TakeWeaponStrategy
+
+@enduml

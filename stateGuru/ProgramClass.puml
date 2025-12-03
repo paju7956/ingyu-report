@@ -1,0 +1,40 @@
+@startuml
+title State Pattern Example
+
+interface IAbstractState {
+    +RequestHandle(Context cxt)
+    +GetName() : string
+}
+
+class ConcreteStateA {
+    +RequestHandle(Context cxt)
+    +GetName() : string
+}
+
+class ConcreteStateB {
+    +RequestHandle(Context cxt)
+    +GetName() : string
+}
+
+class ConcreteStateC {
+    -ConcreteStateC()
+    +Instance : ConcreteStateC
+    +RequestHandle(Context cxt)
+    +GetName() : string
+}
+
+class Context {
+    -IAbstractState _state
+    +Context(IAbstractState state)
+    +SetState(IAbstractState state)
+    +Request()
+}
+
+IAbstractState <|.. ConcreteStateA
+IAbstractState <|.. ConcreteStateB
+IAbstractState <|.. ConcreteStateC
+
+Context --> IAbstractState : holds
+
+ConcreteStateB --> ConcreteStateC : changes to
+@enduml

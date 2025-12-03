@@ -1,0 +1,48 @@
+@startuml
+title Strategy vs Template Method Pattern
+
+package "Strategy Pattern" {
+    interface Strategy {
+        + Algorithm()
+    }
+
+    class ConcreteStrategyA {
+        + Algorithm()
+    }
+    class ConcreteStrategyB {
+        + Algorithm()
+    }
+
+    class Context {
+        - Strategy strategy
+        + SetStrategy(Strategy)
+        + Execute()
+    }
+
+    Strategy <|.. ConcreteStrategyA
+    Strategy <|.. ConcreteStrategyB
+    Context --> Strategy : uses
+}
+
+package "Template Method Pattern" {
+    abstract class AbstractClass {
+        + TemplateMethod()
+        # PrimitiveOperation1()
+        # PrimitiveOperation2()
+    }
+
+    class ConcreteClassA {
+        + PrimitiveOperation1()
+        + PrimitiveOperation2()
+    }
+
+    class ConcreteClassB {
+        + PrimitiveOperation1()
+        + PrimitiveOperation2()
+    }
+
+    AbstractClass <|-- ConcreteClassA
+    AbstractClass <|-- ConcreteClassB
+}
+
+@enduml

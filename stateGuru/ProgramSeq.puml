@@ -1,0 +1,23 @@
+@startuml
+title State Pattern Sequence Diagram
+
+actor Client
+participant Context
+participant ConcreteStateA
+participant ConcreteStateB
+participant ConcreteStateC
+
+Client -> Context : new Context(StateA)
+Context -> ConcreteStateA : Request()
+ConcreteStateA --> Context : 실행 완료
+
+Client -> Context : SetState(StateB)
+Context -> ConcreteStateB : Request()
+ConcreteStateB -> Context : SetState(StateC)
+ConcreteStateB --> Context : 실행 완료
+
+Client -> Context : Request()
+Context -> ConcreteStateC : Request()
+ConcreteStateC --> Context : 실행 완료
+
+@enduml

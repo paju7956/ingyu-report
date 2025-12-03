@@ -1,0 +1,55 @@
+@startuml
+title Strategy Pattern - Robot with Move & Translate
+
+' 이동 전략 인터페이스 및 구현
+interface IMoveStrategy {
+    + Move()
+}
+
+class Walk {
+    + Move()
+}
+class Run {
+    + Move()
+}
+
+IMoveStrategy <|.. Walk
+IMoveStrategy <|.. Run
+
+' 번역 전략 인터페이스 및 구현
+interface ITranslateStrategy {
+    + Translate()
+}
+
+class Korean {
+    + Translate()
+}
+class Japanese {
+    + Translate()
+}
+
+ITranslateStrategy <|.. Korean
+ITranslateStrategy <|.. Japanese
+
+' 컨텍스트 클래스
+class Robot {
+    - IMoveStrategy _moveStrategy
+    - ITranslateStrategy _translateStrategy
+    + Robot(IMoveStrategy, ITranslateStrategy)
+    + Move()
+    + Translate()
+    + SetMove(IMoveStrategy)
+    + SetTranslate(ITranslateStrategy)
+}
+
+Robot --> IMoveStrategy : uses
+Robot --> ITranslateStrategy : uses
+
+' 클라이언트 클래스
+class User {
+    + Main(string[] args)
+}
+
+User --> Robot : creates/uses
+
+@enduml

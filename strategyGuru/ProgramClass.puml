@@ -1,0 +1,26 @@
+@startuml ProgramClass
+title TakeWeapon Class Diagram (조건문 기반 구현)
+
+class TakeWeapon {
+    - int state
+    + const int SWORD = 0
+    + const int SHIELD = 1
+    + const int CROSSBOW = 2
+    + void SetWeapon(int state)
+    + void Attack()
+}
+
+class Program {
+    + void Main()
+}
+
+Program --> TakeWeapon : uses
+
+note right of TakeWeapon
+  무기 상태 값에 따라 Attack() 동작을 분기:
+  - SWORD: "칼을 휘두르다"
+  - SHIELD: "방패로 밀친다"
+  - CROSSBOW: "석궁을 발사하다"
+end note
+
+@enduml

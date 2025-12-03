@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "stateApp", "stateGuru\stateApp.csproj", "{C1F8DE1B-310D-00D4-5B05-1E431719814E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "strategyApp", "strategyGuru\strategyApp.csproj", "{E17EDF59-FAA4-E851-5A72-1FF2A68F9C73}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1F8DE1B-310D-00D4-5B05-1E431719814E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1F8DE1B-310D-00D4-5B05-1E431719814E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1F8DE1B-310D-00D4-5B05-1E431719814E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1F8DE1B-310D-00D4-5B05-1E431719814E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E17EDF59-FAA4-E851-5A72-1FF2A68F9C73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E17EDF59-FAA4-E851-5A72-1FF2A68F9C73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E17EDF59-FAA4-E851-5A72-1FF2A68F9C73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E17EDF59-FAA4-E851-5A72-1FF2A68F9C73}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3D5E1687-230B-4DE8-87B2-C60955754138}
+	EndGlobalSection
+EndGlobal
